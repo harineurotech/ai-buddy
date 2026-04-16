@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600&family=Nunito:wght@500;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --world-1-green: #4caf7d;
+  --world-2-electric: #5b7fff;
+  --world-3-orange: #ff7043;
+  --world-4-purple: #9b59b6;
+  --world-5-red: #e74c3c;
+  --world-6-gold: #f39c12;
+  --bg-warm: #fffbf5;
+  --bg-card: #ffffff;
+  --text-primary: #2c2c2c;
+  --text-soft: #6b6b6b;
+  --buddy-body: #b0bec5;
+  --buddy-accent: #29b6f6;
+  --buddy-glow: #ffd54f;
+}
+
+@theme {
+  --font-display: "Baloo 2", cursive;
+  --font-body: "Nunito", sans-serif;
+  --font-data: "Fredoka", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg-warm);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  background:
+    radial-gradient(circle at top, rgba(255, 213, 79, 0.16), transparent 28%),
+    linear-gradient(180deg, #fffdf8 0%, var(--bg-warm) 100%);
+  color: var(--text-primary);
+}
+
+button,
+input,
+a {
+  font: inherit;
+}
+
+button,
+a,
+input {
+  min-height: 48px;
+}
+
+#root {
+  min-height: 100vh;
+}
